@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#071433;
+    min-height:100vh;
+}
+
+header{
+    background:#5b8448;
+    height:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+header h1{
+    color:white;
+    font-size:60px;
+    font-weight:bold;
+    text-shadow:
+        -3px -3px 0 #001a4d,
+         3px -3px 0 #001a4d,
+        -3px  3px 0 #001a4d,
+         3px  3px 0 #001a4d;
+}
+
+main{
+    display:flex;
+    justify-content:center;
+    margin-top:70px;
+}
+
+.login-box{
+    width:400px;
+    height:350px;
+    background:#5b8448;
+    border-radius:25px;
+    position:relative;
+    overflow:hidden;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-top:30px;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:url("../img/patinho.png") center center no-repeat;
+    background-size:220px;
+    opacity:0.25;
+}
+
+.login-box h2{
+    z-index:2;
+    color:white;
+    font-size:40px;
+    margin-bottom:30px;
+
+    text-shadow:
+        -2px -2px 0 #001a4d,
+         2px -2px 0 #001a4d,
+        -2px  2px 0 #001a4d,
+         2px  2px 0 #001a4d;
+}
+
+form{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    z-index:2;
+}
+
+input{
+    width:72%;
+    padding:12px;
+    margin-bottom:20px;
+    border:3px solid #001a4d;
+    border-radius:10px;
+    font-size:20px;
+}
+
+button{
+    width:72%;
+    padding:10px;
+    font-size:22px;
+    border:none;
+    border-radius:10px;
+    background:#7ee04f;
+    color:white;
+    cursor:pointer;
+    border:3px solid #001a4d;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#69c93d;
+}
